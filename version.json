@@ -1,5 +1,5 @@
 {
   "version": "1.0.1",
-  "descarga": "",
-  "notas": ""
+  "descarga": "https://github.com/Joselu2110/fragmentacion-actualizaciones/releases/download/v1.0.1/Instalar_Fragmentacion_1.0.1.exe",
+  "notas": "Primera versión: detección con modelo_v4_m, refinado SAM de rocas grandes, escala por ArUco o 2 clics."
 }
